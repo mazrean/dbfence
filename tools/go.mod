@@ -11,7 +11,7 @@ require (
 	github.com/kisielk/errcheck v1.30.0
 	github.com/kyoh86/exportloopref v0.1.11
 	github.com/lufeee/execinquery v1.2.1
-	github.com/nishanths/exhaustive v0.16.1
+	github.com/nishanths/exhaustive v0.18.0
 	github.com/sanposhiho/wastedassign/v2 v2.1.0
 	github.com/sonatard/noctx v0.5.1
 	github.com/tdakkota/asciicheck v0.4.1
@@ -19,7 +19,7 @@ require (
 	github.com/tommy-muehle/go-mnd/v2 v2.5.1
 	github.com/uudashr/iface v1.5.3
 	golang.org/x/exp v0.0.0-20261014143641-f0251eb4aa3e
-	golang.org/x/tools v0.52.0
+	golang.org/x/tools v0.53.0
 )
 
 require (
@@ -46,8 +46,8 @@ require (
 require (
 	github.com/BurntSushi/toml v1.6.0 // indirect
 	github.com/hashicorp/go-version v1.7.0 // indirect
-	golang.org/x/mod v0.42.0 // indirect
-	golang.org/x/sync v0.24.0 // indirect
+	golang.org/x/mod v0.43.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/text v0.40.0 // indirect
 	honnef.co/go/tools v0.8.2
 )
