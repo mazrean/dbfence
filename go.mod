@@ -22,7 +22,7 @@ require (
 	github.com/mazrean/kessoku v1.2.0
 	github.com/ory/dockertest/v4 v4.0.1
 	github.com/sivchari/kumo v0.33.1
-	github.com/zclconf/go-cty v1.19.0
+	github.com/zclconf/go-cty v1.20.1
 	golang.org/x/sync v0.25.0
 	golang.org/x/text v0.45.0
 	google.golang.org/api v0.319.0
