@@ -17,7 +17,7 @@ require (
 	github.com/fujiwara/tfstate-lookup v1.14.0
 	github.com/go-sql-driver/mysql v1.10.1
 	github.com/google/go-cmp v0.7.0
-	github.com/hashicorp/hcl/v2 v2.25.0
+	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/jackc/pgx/v5 v5.14.1
 	github.com/mazrean/kessoku v1.2.0
 	github.com/ory/dockertest/v4 v4.0.1
