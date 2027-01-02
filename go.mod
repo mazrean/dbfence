@@ -3,7 +3,7 @@ module github.com/mazrean/dbfence
 go 1.27.3
 
 require (
-	cloud.google.com/go/auth v0.24.7
+	cloud.google.com/go/auth v0.24.8
 	cloud.google.com/go/secretmanager v1.26.0
 	github.com/Azure/azure-sdk-for-go/sdk/azcore v1.23.3
 	github.com/alecthomas/kong v1.17.0
