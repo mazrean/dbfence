@@ -21,7 +21,7 @@ require (
 	github.com/jackc/pgx/v5 v5.14.1
 	github.com/mazrean/kessoku v1.2.0
 	github.com/ory/dockertest/v4 v4.0.1
-	github.com/sivchari/kumo v0.33.1
+	github.com/sivchari/kumo v0.35.0
 	github.com/zclconf/go-cty v1.19.0
 	golang.org/x/sync v0.25.0
 	golang.org/x/text v0.45.0
