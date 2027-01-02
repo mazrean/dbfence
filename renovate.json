@@ -3,6 +3,7 @@
   "extends": [
     "config:recommended"
   ],
+  "minimumReleaseAge": "7 days",
   "packageRules": [
     {
       "description": "A dependency bump can raise a module's go directive on its own, which leaves go.work behind and breaks every go command in the workspace. Realign it inside the same commit.",
